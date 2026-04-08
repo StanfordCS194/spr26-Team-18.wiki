@@ -7,6 +7,6 @@ Welcome to the spr26-Team-18 wiki!
 
 |                        | Rohan Karunaratne | Aarzoo Aggarwal | Nicholas Ingino | Lauren Owens | Tanvi Deshpande |
 |------------------------|-------------------|-----------------|-----------------|--------------|-----------------|
-| Photo                  |![1723057086742](https://github.com/user-attachments/assets/fb2ddaa5-3bd8-425b-8442-341e96c3f418)|                 |                 |              |![](images/nicholas.jpg)|
+| Photo                  |![1723057086742](https://github.com/user-attachments/assets/fb2ddaa5-3bd8-425b-8442-341e96c3f418)|                 |                 |              |![](team_images/nicholas.jpg)|
 | Areas of Expertise     |     Robotics      |                 |                 |              |                 |
 | Contact Info           |rohan3@stanford.edu|                 |                 |              |                 |
