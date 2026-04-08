@@ -8,5 +8,5 @@ Welcome to the spr26-Team-18 wiki!
 |                        | Rohan Karunaratne | Aarzoo Aggarwal | Nicholas Ingino | Lauren Owens | Tanvi Deshpande |
 |------------------------|-------------------|-----------------|-----------------|--------------|-----------------|
 | Photo                  |                   |                 |                 |              |                 |
-| Contact Info           |                   |                 |                 |              |                 |
 | Areas of Expertise     |                   |                 |                 |              |                 |
+| Contact Info           |                   |                 |                 |              |                 |
