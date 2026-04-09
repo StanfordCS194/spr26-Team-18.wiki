@@ -1,7 +1,7 @@
 Welcome to the spr26-Team-18 wiki!
 
 
-# Legible
+# Legi-Bill
 
 # Team Members
 
