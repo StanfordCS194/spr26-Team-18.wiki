@@ -1,7 +1,7 @@
 Welcome to the spr26-Team-18 wiki!
 
 
-# Team 404
+# Cardinal Circuits
 
 # Team Members
 
@@ -11,3 +11,5 @@ Welcome to the spr26-Team-18 wiki!
 | Areas of Expertise     |     Robotics      |Systems Security  |   Security & Backend     |  Natural Language Processing   |        AI & Optimization         |
 | Gaps   |          |         |       | Frontend   |           |
 | Contact Info           |rohan3@stanford.edu| aarzooag@stanford.edu|ningino@stanford.edu|    lowens21@stanford.edu          |        tanvimd@stanford.edu         |
+
+Team Song: _Strawberry Fields Forever_ by The Beatles
