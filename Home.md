@@ -3,6 +3,9 @@ Welcome to the spr26-Team-18 wiki!
 
 # Legi-Bill
 
+<img src="https://github.com/StanfordCS194/spr26-Team-18/blob/main/wiki/logo.png" width="200" />
+
+
 # Team Members
 
 |                        | Rohan Karunaratne | Aarzoo Aggarwal | Nicholas Ingino | Lauren Owens | Tanvi Deshpande |
