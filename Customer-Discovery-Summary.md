@@ -1,11 +1,19 @@
-The rationale for determining your target audience (who is the desperate  user?)
+In order to gauge user feedback for our initial prototype of Legi-Bill, we engaged with teams that would be most likely to utilize our product. This includes smaller bootstrapped teams looking for an accessible legal tool, individuals scoping MVPs who might need legal advice but are unable to acquire formal legal resources, and legal teams looking to add AI to their workflow. 
 
-How did you become more of an expert on this target audience?
+We divided our target user segments into 3 different subsections. 
+1. Smaller startups with limited funding, who are looking to build in a legally involved space. Think healthcare, veterinarian infrastructure, etc. 
+2. Single person innovators who are scoping products, but might need some legal direction to guide product decisions and possible barriers to market entry. 
+3. Existing legal teams at companies of all sizes, who are looking to expedite their research process using some AI augmentation to their existing workflow. 
 
-How many members of the target audience did you interact with in real time?
+## Rationale for Picking Target Audience
+We determined these target markets by referring back to our objective with this product; we want to build AI software that bring resources that were previously inaccessible, to a broader audience. These 3 target markets highlight all possible phases of engagement with that market, being the single person startup, mid size startup with some funding, and larger more developed enterprise teams. Furthermore, all of these demographics align with our interest in an enterprise facing tool. 
 
-What prototypes were you able to get in front of the target audience and how did you measure the response to these prototypes?  What type of data were you able to collect in addition to subjective observations?
+## How we became an expert on this target audience
 
-A tabular display of the data you collected
+## Number of initial customers who interacted with our MVP
 
-Update your PRD according to your learnings
+## Prototype and customer response to MVP + data collection methods from initial customers for improving product
+
+## Data
+
+## PRD Updates Made
