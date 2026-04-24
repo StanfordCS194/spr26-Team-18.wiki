@@ -1,4 +1,5 @@
-[# Our PRD](https://docs.google.com/document/d/13O999I483w0FJb-R2HTw56yhl5LxBKVeMlO1cyrXn9s/edit?tab=t.0)
+# PRD
+[Our PRD](https://docs.google.com/document/d/13O999I483w0FJb-R2HTw56yhl5LxBKVeMlO1cyrXn9s/edit?tab=t.0)
 
 ### Version History
 * 4/3/2026 Version 0.1 - Template created
