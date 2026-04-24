@@ -111,3 +111,9 @@ Aspects of this legal perspective are especially helpful as we continue to desig
  
 
 ## PRD Updates Made
+### Feature 2
+We will no longer be using Feature 2 to show how lobbyists are voting on environmental bills. From our insight gained from Customer 2, we will be displaying cases with these laws and relevant interpretations. Litigation procedures rely on precedent and these human interpretations, therefore we will display these in order for our clients to maintain compliance.
+### Inclusion of Administrative Law
+Because the EPA has a heavy stake in environmental laws and thus environmental compliance, we will also use Legi-Scan to include relevant EPA policies and amendments.
+###Continuous monitoring of compliance
+Instead of a one-time presentation of relevant environmental bills, Legi-Scan will perform a daily fetch of environmental bills and pertinent cases to display the most up-to-date information to clients.
