@@ -97,6 +97,8 @@ Aspects of this legal perspective are especially helpful as we continue to desig
 ### Customer 1: 
 - Customer Satisfaction Score 7/10, liked clean UI and easy to navigate search functionality, wish there were more enterprise centered applications like slack bot or code base agent
 - Most Engaged Page: Bill-lookup, interacted alot on this page, unsure if it was more for exploration purposes or genuine risk assessment for legislation impact, might need to be studied over a longer time horizon.
+- Would recommend to another YC company: Yes! 
+- Clicks per page: many clicks on Bill Lookup page, clicked through most bills listed on primary list
 
 
 ### Customer 2: 
@@ -105,8 +107,7 @@ Aspects of this legal perspective are especially helpful as we continue to desig
      - Appreciated the dashboard of how government officials voted, but did not find relevance to business purposes
      - Liked the synopsis page and the associated UI
 - Most Engaged Page: Bill-Lookup, looking for hallucinations and legal grounding within this page
-- Would recommend to another YC company: Yes! 
-= Clicks per page: many clicks on Bill Lookup page, clicked through most bills listed on primary list
+
  
 
 ## PRD Updates Made
