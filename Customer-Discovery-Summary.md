@@ -57,13 +57,22 @@ We had 2 initial potential customers interact with our MVP. This led to valuable
 ## Prototype and customer response to MVP + data collection methods from initial customers for improving product
 
 ### Customer 1: YC Founder, current team size of 3. 
-When interviewing our YC founder, we found his approach to be very tool oriented. His feedback was largely based 
+When interviewing our YC founder, we found his approach to be very tool oriented. His feedback was largely based implementation-level applications of LegiBill. 
 
-- How HIPPA is changing month to month
-- HIPPA specific thing, what can be added to models, etc. 
-- Ideal tool: chatbot (default), view state of code base, at risk encryption here. flag stuff in real time. 
+His primary product is in the automation of healthcare and veterinarian workspace. His team is coming up with unique ways to leverage APIs, browser agents, and agentic workflow to help automate tasks that involve a very antique backend, and in a fractured market with many CRM providers. 
+
+During his interview, most of his questions pertained to how such a tool could help him with: 
+- How HIPAA is changing month to month
+- HIPPA specific queries, like what can be added to models, etc. 
 - Charts for how different services are integrated, and how HIPPA compliant it is
-- or just fix the bug if it is agentic
+- Or just fix the bug if it is agentic
+
+His ideal tool would most probably be a chat bot interface, but he also said it would be of great strategic value to have something that could view the state of the code base, flag possible security risks, and areas that were not compliant with current legislation, and potentially even make active changes to bring these aspects into compliance. 
+
+Several aspects of this interview are directly applicable to us building LegiBill in the environmental space. Namely: 
+1. Users want continuous monitoring. LegiBill's value is not a single compliance report but a monitor that detects when a regulation changes and reassesses the company's possible exposure against new laws.
+2. The tool has to see the company, and company specific data. LegiBill should be given read access to the operational data that determines compliance (whatever that backend may look like) so it can map new legislation onto what the company does.
+3. Chatbot is the default interface, but agentic remediation is where real value is. For LegiBill this means shipping a chat interface for exploratory queries is a good start, with the harder feature worth building toward being an agent that make live adjustments without human intervention, but also safely and responsibly. 
 
 ## Data
 
