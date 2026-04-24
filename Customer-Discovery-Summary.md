@@ -26,27 +26,27 @@ These conversations informed our early assumptions and highlighted high-priority
 2. Indirect Insight into Larger Legal Teams
 To account for limited access to enterprise compliance teams, we supplemented our understanding through:
 
-* * Public case studies and write-ups on large legal team workflows
-* * Documentation and marketing materials from legal-tech tools targeting enterprises
-* * Observations of how AI is currently being positioned within legal environments
+* Public case studies and write-ups on large legal team workflows
+* Documentation and marketing materials from legal-tech tools targeting enterprises
+* Observations of how AI is currently being positioned within legal environments
 
 This allowed us to approximate the needs of larger teams, particularly around efficiency, research acceleration, and workflow integration.
 
 3. Community-Led Discovery
-* * We analyzed discussions across founder and builder communities (e.g., forums, Slack groups, and online threads), where legal concerns frequently surface. Across these sources, we observed consistent patterns:
+We analyzed discussions across founder and builder communities (e.g., forums, Slack groups, and online threads), where legal concerns frequently surface. Across these sources, we observed consistent patterns:
 
-* * Confusion around regulatory requirements in specific industries
-* * Heavy reliance on ad hoc research rather than structured legal support
-* * Delayed engagement with legal professionals due to cost
+* Confusion around regulatory requirements in specific industries
+* Heavy reliance on ad hoc research rather than structured legal support
+* Delayed engagement with legal professionals due to cost
 
 These recurring themes reinforced and expanded upon insights from our interviews.
 
 4. Workflow and Pain Point Mapping
 We broke down the legal decision-making journey across our segments:
 
-* * Solo builders validating whether an idea is legally viable
-* * Startups navigating compliance as they build and scale
-* * Legal teams optimizing internal research and review processes
+* Solo builders validating whether an idea is legally viable
+* Startups navigating compliance as they build and scale
+* Legal teams optimizing internal research and review processes
 
 This helped us identify key friction points where improved accessibility and automation could create value.
 
