@@ -10,6 +10,46 @@ We determined these target markets by referring back to our objective with this 
 
 ## How we became an expert on this target audience
 
+We developed our understanding of our target audience through a combination of target user conversations, independent research, and hands-on analysis of real-world workflows.
+
+1. Focused Engagement with Accessible Customers
+We concentrated our direct outreach on solo builders and smaller startups, as they were more accessible and more immediately aligned with our product's initial value proposition. While we were unable to directly engage compliance teams at Fortune 500 companies, this constraint reinforced our focus on users who face the most acute accessibility challenges around legal resources.
+
+We conducted two in-depth interviews within this group, which provided strong directional insights into:
+
+How founders navigate legal uncertainty in early stages
+Trade-offs between speed, cost, and legal rigor
+Openness to AI-assisted legal guidance
+
+These conversations informed our early assumptions and highlighted high-priority problem areas.
+
+2. Indirect Insight into Larger Legal Teams
+To account for limited access to enterprise compliance teams, we supplemented our understanding through:
+
+Public case studies and write-ups on large legal team workflows
+Documentation and marketing materials from legal-tech tools targeting enterprises
+Observations of how AI is currently being positioned within legal environments
+
+This allowed us to approximate the needs of larger teams, particularly around efficiency, research acceleration, and workflow integration.
+
+3. Community-Led Discovery
+We analyzed discussions across founder and builder communities (e.g., forums, Slack groups, and online threads), where legal concerns frequently surface. Across these sources, we observed consistent patterns:
+
+Confusion around regulatory requirements in specific industries
+Heavy reliance on ad hoc research rather than structured legal support
+Delayed engagement with legal professionals due to cost
+
+These recurring themes reinforced and expanded upon insights from our interviews.
+
+4. Workflow and Pain Point Mapping
+We broke down the legal decision-making journey across our segments:
+
+Solo builders validating whether an idea is legally viable
+Startups navigating compliance as they build and scale
+Legal teams optimizing internal research and review processes
+
+This helped us identify key friction points where improved accessibility and automation could create value.
+
 ## Number of initial customers who interacted with our MVP
 
 ## Prototype and customer response to MVP + data collection methods from initial customers for improving product
