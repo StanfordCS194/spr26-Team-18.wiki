@@ -74,6 +74,20 @@ Several aspects of this interview are directly applicable to us building LegiBil
 2. The tool has to see the company, and company specific data. LegiBill should be given read access to the operational data that determines compliance (whatever that backend may look like) so it can map new legislation onto what the company does.
 3. Chatbot is the default interface, but agentic remediation is where real value is. For LegiBill this means shipping a chat interface for exploratory queries is a good start, with the harder feature worth building toward being an agent that make live adjustments without human intervention, but also safely and responsibly. 
 
+
+### Customer 2: Legal Student, insight into compliance in corporate businesses
+
+When interviewing our customer with legal insight, we attempted to gain insights as to how our tool would aid and/or replace legal & compliance departments at mid to large-scale companies.
+
+While our legal student does not have relevant work experience in adminstrative law nor compliance, he can speak to the potential use cases of our product in corporate legal applications and provide ethical and safety recommendations. 
+
+In our interview, our questions pertained to:
+- What would make this tool more valuable for legal information synthesis than a regular LLM (ChatGPT, Anthropic)?
+- If a company had a compliance department, how could you see our tool aiding professionals?
+- If a company did not have a legal and compliance department, how could you see this tool being used to aid operations?
+
+Our interviwee noted the 
+
 ## Data
 
 ## PRD Updates Made
