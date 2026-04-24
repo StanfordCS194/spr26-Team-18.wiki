@@ -117,3 +117,6 @@ We will no longer be using Feature 2 to show how lobbyists are voting on environ
 Because the EPA has a heavy stake in environmental laws and thus environmental compliance, we will also use Legi-Scan to include relevant EPA policies and amendments.
 ###Continuous monitoring of compliance
 Instead of a one-time presentation of relevant environmental bills, Legi-Scan will perform a daily fetch of environmental bills and pertinent cases to display the most up-to-date information to clients.
+### Exploration into Slack Bot Vertical
+Possible huge value add for easy integration and prompting via a tool that already has capture with enterprise clients
+
