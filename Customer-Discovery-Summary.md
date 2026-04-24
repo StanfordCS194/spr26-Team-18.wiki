@@ -79,14 +79,19 @@ Several aspects of this interview are directly applicable to us building LegiBil
 
 When interviewing our customer with legal insight, we attempted to gain insights as to how our tool would aid and/or replace legal & compliance departments at mid to large-scale companies.
 
-While our legal student does not have relevant work experience in adminstrative law nor compliance, he can speak to the potential use cases of our product in corporate legal applications and provide ethical and safety recommendations. 
+While our legal student does not have relevant work experience in administrative law nor compliance, he can speak to the potential use cases of our product in corporate legal applications and provide ethical and safety recommendations. 
 
 In our interview, our questions pertained to:
 - What would make this tool more valuable for legal information synthesis than a regular LLM (ChatGPT, Anthropic)?
 - If a company had a compliance department, how could you see our tool aiding professionals?
 - If a company did not have a legal and compliance department, how could you see this tool being used to aid operations?
 
-Our interviwee noted the 
+Our interviewee noted the potential legal implications for using this tool. Legal professionals or companies that use this tool for legal purposes are held liable in litigation proceedings if found non-compliant with a policy. If an LLM falsely reports information or hallucinates and companies use this interpretation, they will be held responsible, thus risking financial and reputational damages. Such missteps are inherently a lack of compliance.
+
+Aspects of this legal perspective are especially helpful as we continue to design Legi-Bill. Namely: 
+1. Environmental compliance is not only dependent on federal, state, and local laws, but also administrative law. The Environmental Protection Agency (EPA) is responsible for a large majority of environmental bills and associated policies. Any releases or policy changes in this agency should also be reflected in Legi-Bill.
+2. Not only is compliance dependent on what the law states in writing, but interpretation. Therefore, we should include relevant cases and context for interpretation of these laws to provide the best compliance suggestion.
+3. If we are building for companies who do not have legal & compliance departments, it would be helpful to display the hierarchy of these laws (agency -> federal -> state -> local) to show the relative enforcement and consequences for noncompliance.
 
 ## Data
 
