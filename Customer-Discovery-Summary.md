@@ -52,7 +52,18 @@ This helped us identify key friction points where improved accessibility and aut
 
 ## Number of initial customers who interacted with our MVP
 
+We had 2 initial potential customers interact with our MVP. This led to valuable insights that dictated improvements to our PRD, and the overall direction LegiBill was going to explore. 
+
 ## Prototype and customer response to MVP + data collection methods from initial customers for improving product
+
+### Customer 1: YC Founder, current team size of 3. 
+When interviewing our YC founder, we found his approach to be very tool oriented. His feedback was largely based 
+
+- How HIPPA is changing month to month
+- HIPPA specific thing, what can be added to models, etc. 
+- Ideal tool: chatbot (default), view state of code base, at risk encryption here. flag stuff in real time. 
+- Charts for how different services are integrated, and how HIPPA compliant it is
+- or just fix the bug if it is agentic
 
 ## Data
 
