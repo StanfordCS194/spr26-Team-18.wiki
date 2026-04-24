@@ -105,6 +105,8 @@ Aspects of this legal perspective are especially helpful as we continue to desig
      - Appreciated the dashboard of how government officials voted, but did not find relevance to business purposes
      - Liked the synopsis page and the associated UI
 - Most Engaged Page: Bill-Lookup, looking for hallucinations and legal grounding within this page
+- Would recommend to another YC company: Yes! 
+= Clicks per page: many clicks on Bill Lookup page, clicked through most bills listed on primary list
  
 
 ## PRD Updates Made
