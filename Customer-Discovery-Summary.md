@@ -96,5 +96,7 @@ Aspects of this legal perspective are especially helpful as we continue to desig
 ## Data
 ### Customer 1: 
 - Customer Satisfaction Score 7/10, liked clean UI and easy to navigate search functionality, wish there were more enterprise centered applications like slack bot or code base agent
+- Most Engaged Page: Bill-lookup, interacted alot on this page, unsure if it was more for exploration purposes or genuine risk assessment for legislation impact, might need to be studied over a longer time horizon.
+ 
 
 ## PRD Updates Made
