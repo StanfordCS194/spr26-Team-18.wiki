@@ -97,6 +97,14 @@ Aspects of this legal perspective are especially helpful as we continue to desig
 ### Customer 1: 
 - Customer Satisfaction Score 7/10, liked clean UI and easy to navigate search functionality, wish there were more enterprise centered applications like slack bot or code base agent
 - Most Engaged Page: Bill-lookup, interacted alot on this page, unsure if it was more for exploration purposes or genuine risk assessment for legislation impact, might need to be studied over a longer time horizon.
+
+
+### Customer 2: 
+- Customer Satisfaction Score: 6/10 
+     - Lack of substantive support for legal professionals, no citing of policies or linking to documents
+     - Appreciated the dashboard of how government officials voted, but did not find relevance to business purposes
+     - Liked the synopsis page and the associated UI
+- Most Engaged Page: Bill-Lookup, looking for hallucinations and legal grounding within this page
  
 
 ## PRD Updates Made
