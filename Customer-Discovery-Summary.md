@@ -94,5 +94,7 @@ Aspects of this legal perspective are especially helpful as we continue to desig
 3. If we are building for companies who do not have legal & compliance departments, it would be helpful to display the hierarchy of these laws (agency -> federal -> state -> local) to show the relative enforcement and consequences for noncompliance.
 
 ## Data
+### Customer 1: 
+- Customer Satisfaction Score 7/10, liked clean UI and easy to navigate search functionality, wish there were more enterprise centered applications like slack bot or code base agent
 
 ## PRD Updates Made
