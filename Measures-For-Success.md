@@ -27,7 +27,7 @@
 # Key Performance Indicators (KPIs)
 
 | Key Performance Indicators (KPIs) | Details | Relevant Metrics and Notes | Score |
-|---|---|---|
+|---|---|---|---|
 | Time to identify relevant compliance issue | Time from entering the platform to opening a law, case, or compliance implication deemed relevant | Goal is under 5 minutes during prototype testing | 0.3 |
 | Task completion rate | Percentage of users able to complete intended prototype workflows without assistance | Example tasks include searching a law, viewing a case, and identifying compliance implications | 0.3 |
 | Summary usefulness score | User-rated score (1–5) evaluating usefulness of plain-language summaries | Measures effectiveness of LLM-generated explanations | 0 |
