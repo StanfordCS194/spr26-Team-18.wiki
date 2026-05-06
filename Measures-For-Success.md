@@ -1,7 +1,7 @@
 # Objectives and Key Results (OKRs)
 
 | 0 | 0.3 | 0.5 | 0.7 | 1.0 |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 | Not Started | To Be Determined | On Track | Delivered | Beyond Expectations |
 
 | Objectives and Key Results (OKRs) | Notes | Score |
