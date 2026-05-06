@@ -25,6 +25,15 @@
 
 ---
 
+| Objectives and Key Results (OKRs) | Notes | Scores |
+|---|---|---|
+| **O3: Evaluate the accessibility of otherwise "hard to access" legislative and compliance information** | Focused on measuring how reliably users without dedicated legal teams can find and consume the right information | 0.5 |
+| KR1 | Present relevant data that is up to date, and pertinent to either a user's query, or company relevant information | 0.3 |
+| KR2 | Achieves adequate coverage of that company's risk exposure as measured by the difference between the content presented and the content relevant to a user | 0.3 |
+| KR3 | Evaluate equivalent legal counsel cost to acquire comparable data, and serve relevant information a substantial fraction of cost | 0 |
+
+---
+
 # Key Performance Indicators (KPIs)
 
 | Key Performance Indicators (KPIs) | Details | Relevant Metrics and Notes | Score |
