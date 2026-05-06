@@ -1,11 +1,11 @@
 # Objectives and Key Results (OKRs)
 
 | 0 | 0.3 | 0.5 | 0.7 | 1.0 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Not Started | To Be Determined | On Track | Delivered | Beyond Expectations |
 
 | Objectives and Key Results (OKRs) | Notes | Score |
-|---|---|
+|---|---|---|
 | **O1: Make environmental compliance information easier to understand and actionable for mid-market companies** | Focused on helping users quickly identify and understand relevant environmental compliance risks | 0.5 |
 | KR1 | Generate plain-language summaries for all indexed environmental laws and associated legal cases in the MVP | 0.3 |
 | KR2 | Achieve an average usefulness/clarity score of 4/5 or higher during prototype testing | 0 |
@@ -15,7 +15,7 @@
 ---
 
 | Objectives and Key Results (OKRs) | Notes | Scores |
-|---|---|
+|---|---|---|
 | **O2: Build a reliable and continuously updated compliance intelligence platform** | Focused on maintaining accurate and current environmental compliance information | 0.5 |
 | KR1 | Implement a daily ingestion pipeline for legislation, legal cases, and EPA guidance | 0.3 |
 | KR2 | Link at least 80% of indexed environmental laws to relevant legal cases | 0 |
