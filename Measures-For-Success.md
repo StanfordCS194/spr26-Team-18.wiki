@@ -18,9 +18,10 @@
 |---|---|---|
 | **O2: Build a reliable and continuously updated compliance intelligence platform** | Focused on maintaining accurate and current environmental compliance information | 0.5 |
 | KR1 | Implement a daily ingestion pipeline for legislation, legal cases, and EPA guidance | 0.3 |
-| KR2 | Link at least 80% of indexed environmental laws to relevant legal cases | 0 |
-| KR3 | Refresh platform data every 24 hours with newly available compliance information | 0 |
-| KR4 | Display connected relationships between Law → Case → Regulatory Guidance | 0 |
+| KR2 | Present company-specific environmental impact along with compliance rating | 0.5 |
+| KR3 | Link at least 80% of indexed environmental laws to relevant legal cases | 0 |
+| KR4 | Refresh platform data every 24 hours with newly available compliance information | 0 |
+| KR5 | Display connected relationships between Law → Case → Regulatory Guidance | 0 |
 
 ---
 
@@ -30,6 +31,7 @@
 |---|---|---|---|
 | Time to identify relevant compliance issue | Time from entering the platform to opening a law, case, or compliance implication deemed relevant | Goal is under 5 minutes during prototype testing | 0.3 |
 | Task completion rate | Percentage of users able to complete intended prototype workflows without assistance | Example tasks include searching a law, viewing a case, and identifying compliance implications | 0.3 |
+Legal correctness rating | Percentage of correct and applicable policy/bill summaries | Measures reliability and cohesion of legal summaries presented to clients | 0.1 |
 | Summary usefulness score | User-rated score (1–5) evaluating usefulness of plain-language summaries | Measures effectiveness of LLM-generated explanations | 0 |
 | Compliance relevance score | User-rated score (1–5) indicating whether surfaced information felt relevant to company operations | Helps validate company-specific matching | 0 |
 | Percentage of laws linked to cases | Percentage of indexed environmental laws associated with at least one relevant legal case | Measures effectiveness of legal relationship mapping | 0 |
