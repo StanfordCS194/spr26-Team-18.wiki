@@ -62,7 +62,10 @@ https://docs.google.com/forms/d/e/1FAIpQLScB7pP_iP8WyqIqC23pZ0IQpyqppzCiXoG9N1di
 3. Was there a moment where you got stuck or weren't sure what to do next? Describe it.
 4. Which of the four tabs — Startup Health, Legal, Recommendations, Financial — felt most useful to you as a founder? Which felt least?
 5. If you were a founder who'd just completed a funding round, would you pay for this? What would you pay?
-6. What's the single most important thing we should fix or add?
+6. Which website did you prefer?
+7. What feature of the second UI did you like the most?
+8. What feature of the first UI did you like the most?
+7. What's the single most important thing we should fix or add?
 
 ---
 
