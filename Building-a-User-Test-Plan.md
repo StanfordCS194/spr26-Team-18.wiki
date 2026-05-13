@@ -40,8 +40,12 @@ Go to **Legal** in the sidebar. Describe a company (the same one or a different 
 **Task 4 — Try the Financial tab (2–3 min)**
 Go to **Financial**. Upload a financial document or paste some transaction text and run the IRS compliance scan. Look at the result. Would you trust this output? What would make you trust it more?
 
-**Task 5 — Free exploration (remaining time)**
+**Task 5 - Testing different UI's**
+We created another UI layout - pretty similar flow but different color scheme. It should be open on another tab. Which one do you prefer? Which UI is more appealing? Which one are you more inclined to trust?
+
+**Task 6 — Free exploration (remaining time)**
 Go anywhere you haven't been yet. Navigate around as you naturally would. Notice anything that felt broken, confusing, or particularly good.
+
 
 ---
 
