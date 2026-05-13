@@ -53,9 +53,7 @@ Go anywhere you haven't been yet. Navigate around as you naturally would. Notice
 
 A teammate will observe silently and take notes — you don't need to manage a separate feedback doc. The single most important thing you can do is **think out loud**: say what you expect before you click, what you're confused by, and what you think the output is telling you.
 
-After the session, you'll fill out a short **[text](https://docs.google.com/forms/d/e/1FAIpQLScB7pP_iP8WyqIqC23pZ0IQpyqppzCiXoG9N1diUWnOAYqXCg/viewform?usp=dialog)* (5 minutes):
-
-https://docs.google.com/forms/d/e/1FAIpQLScB7pP_iP8WyqIqC23pZ0IQpyqppzCiXoG9N1diUWnOAYqXCg/viewform?usp=dialog
+After the session, you'll fill out a short **[Google Form](https://docs.google.com/forms/d/e/1FAIpQLScB7pP_iP8WyqIqC23pZ0IQpyqppzCiXoG9N1diUWnOAYqXCg/viewform?usp=dialog)* (5 minutes):
 
 1. When you landed on the app, did you immediately understand what it was for? *(1–5 scale)*
 2. Did the Startup Health grade output feel credible? What would make it feel more credible?
