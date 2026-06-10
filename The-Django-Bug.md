@@ -19,4 +19,4 @@ Why Trivy missed it: Trivy's uv/pyproject parser skips [project].dependencies in
 
 
 
-<img width="2482" height="1000" alt="image" src="https://github.com/user-attachments/assets/16d74dc7-e8a6-41b0-ac56-c189fd413031" />
+<img width="2482" height="500" alt="image" src="https://github.com/user-attachments/assets/16d74dc7-e8a6-41b0-ac56-c189fd413031" />
