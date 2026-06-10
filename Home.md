@@ -5,6 +5,7 @@ Welcome to the spr26-Team-18 wiki!
 
 <img src="https://github.com/StanfordCS194/spr26-Team-18/blob/main/wiki/logo.png" width="200" />
 
+[Promo Video](https://drive.google.com/file/d/1DABMUwRQGYm22echNo9nlpENbur3o0jd/view?usp=sharing)
 
 # Team Members
 
