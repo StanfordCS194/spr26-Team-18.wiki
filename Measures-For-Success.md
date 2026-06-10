@@ -1,14 +1,4 @@
-# Objectives and Key Results (OKRs)
 
-| Score | Label |
-|---|---|
-| 0 | Not Started |
-| 0.3 | To Be Determined |
-| 0.5 | On Track |
-| 0.7 | Delivered |
-| 1.0 | Beyond Expectations |
-
----
 
 ## O1: Build a reliable multi-axis compliance scanner that surfaces actionable findings from real codebases
 > Focused on delivering a working scanner that produces meaningful, legally-grounded findings across multiple compliance domains
