@@ -37,7 +37,6 @@
 
 ---
 ## O4: Deliver accurate and actionable financial compliance findings from user-provided company information and documents
-> Focused on ensuring startups understand their IRS and state-level financial reporting obligations based on their specific size, funding stage, and operating context
 
 | Key Result | Notes | Score |
 |---|---|---|
