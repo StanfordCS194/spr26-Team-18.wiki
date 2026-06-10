@@ -1,7 +1,7 @@
 
 
 ## O1: Build a reliable multi-axis compliance scanner that surfaces actionable findings from real codebases
-> Focused on delivering a working scanner that produces meaningful, legally-grounded findings across multiple compliance domains
+
 
 | Key Result | Notes | Score |
 |---|---|---|
@@ -13,7 +13,7 @@
 ---
 
 ## O2: Ground scanner findings in current legislation via a maintained bill database
-> Focused on ensuring findings are tied to real, up-to-date law rather than static heuristics
+
 
 | Key Result | Notes | Score |
 |---|---|---|
@@ -25,7 +25,7 @@
 ---
 
 ## O3: Deliver a compliance report that is understandable and actionable for non-legal users
-> Focused on ensuring founders and early engineers can read and act on findings without legal training
+
 
 | Key Result | Notes | Score |
 |---|---|---|
