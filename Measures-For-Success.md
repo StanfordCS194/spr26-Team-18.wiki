@@ -60,3 +60,4 @@
 | Report clarity score | User-rated score (1–5) on readability of plain-language findings | Collected during demo feedback | 0 |
 | Nightly pipeline success rate | Percentage of successful bill database refresh cycles | Measures reliability of legislation ingestion infrastructure | 0.3 |
 | Time to first finding | Time from repo connection to first compliance finding displayed | Goal is under 2 minutes for demo | 0 |
+|Comparison to Trivy | Most popular DevSecOps open-source security vulnerability scanner that only uses static scanning| Goal is to at least match, and find more vulnerabilities|0|
