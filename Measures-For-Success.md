@@ -24,6 +24,7 @@
 
 ---
 
+
 ## O3: Deliver a compliance report that is understandable and actionable for non-legal users
 
 
@@ -33,6 +34,18 @@
 | KR2 | Each finding includes a plain-language explanation readable by a non-lawyer | 0.3 |
 | KR3 | Achieve an average clarity/usefulness score of 4/5 or higher during demo feedback | 0 |
 | KR4 | Viewer can identify highest-priority remediation action within 5 minutes of opening report | 0 |
+
+---
+## O4: Deliver accurate and actionable financial compliance findings from user-provided company information and documents
+> Focused on ensuring startups understand their IRS and state-level financial reporting obligations based on their specific size, funding stage, and operating context
+
+| Key Result | Notes | Score |
+|---|---|---|
+| KR1 | Company intake form operational, capturing size, seed round, operating state, and domain | 0 |
+| KR2 | Financial compliance agent successfully ingests and scans at least 2 types of user-provided documents (e.g. tax filings, financial statements) | 0 |
+| KR3 | Agent surfaces findings across at least 2 distinct financial compliance axes (e.g. IRS reporting requirements, state-level obligations) | 0 |
+| KR4 | All findings are ranked by severity and include a plain-language explanation of the compliance risk | 0 |
+| KR5 | Successfully run financial compliance scans on at least 3 simulated or real startup profiles at demo | 0 |
 
 ---
 
