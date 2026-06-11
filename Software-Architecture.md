@@ -11,6 +11,11 @@ The compliance system has four main capabilities:
 - **Financial compliance audit**: review of startup tax and finance documents against stage-specific IRS/tax expectations.
 - **Product/PRD compliance triage**: rule-based product compliance review from PRD text.
 
+# Key Challenges or Issues
+- One of the challenges of working with LLMs is that they may hallucinate. This poses a great risk to our product, as we want our findings to be real and evidence based. To achieve this, we have a legal intelligence pipeline which provides context to our agents/scanners, so that their findings are based in truth.
+
+- The judges at the software fair helped us realize that one challenge to be aware of with our product is that source code is some of a company's most valuable assets. A future improvement that could be made to our product is working on a pipeline to scan a company's code in a secure way.
+
 ## System Context
 
 ```mermaid
