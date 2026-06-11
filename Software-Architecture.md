@@ -1,14 +1,5 @@
 # Software Architecture
 
-## Purpose
-
-This repository contains a compliance and legal-risk analysis product with two major product surfaces:
-
-- **Legi-Bill**: California environmental bill discovery, summarization, company matching, and regulatory exposure grading.
-- **Startup Risk Scanner**: static repository scanning for compliance, security, supply-chain, legal-document, and startup-readiness signals.
-
-The current system is optimized for local/demo operation: a React frontend talks to a FastAPI backend, while scanner and legal-intelligence logic runs in-process as Python modules.
-
 ## System Context
 
 ```mermaid
